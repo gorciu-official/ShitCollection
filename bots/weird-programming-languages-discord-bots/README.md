@@ -2,6 +2,7 @@
 
 We already have:
 - [pehape aka PHP bot](src/main.php)
+- [asm type shit bot](src/bot.asm)
 
 
 Outside of repo:
