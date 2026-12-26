@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "scripts": {
+    "esbuild": "esbuild ../target/js/main.js --bundle --outfile=../target/out.js --target=es2015 --format=esm"
+  }
+}

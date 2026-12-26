@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "target": "ES2015",
+        "module": "ES2015",
+        "outDir": "../target/js",
+        "rootDir": "src",
+        "strict": true
+    },
+    "include": ["src/**/*.ts"]
+}
